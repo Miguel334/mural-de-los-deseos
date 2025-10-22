@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Birthstone&family=Indie+Flower&family=Meow+Script&family=Quintessential&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Shadows+Into+Light&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-menta: #D6E7DA;
+  --color-vainilla: #FAF39E;
+  --color-sol: #F3E573;
+  --color-yema: #F9CF5C;
+  --color-arcilla:#E89F67;
+
+  --font-birthstone: 'Birthstone', cursive;
+  --font-indie-flower: 'Indie Flower', cursive;   
+  --font-quintessential: 'Quintessential', serif;
+  --font-shadows-into-light: 'Shadows Into Light', cursive;
+  --font-meow-script: 'Meow Script', cursive;
+  --font-roboto-flex: 'Roboto Flex', sans-serif;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--color-menta);
+  
+}
